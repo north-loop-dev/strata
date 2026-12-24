@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Troubleshooting and known issues (upstream Strata)
+    url: https://github.com/Niko1221/Strata/blob/main/docs/DETAILS.md#troubleshooting
+    about: Upstream's symptom-to-fix table for crashes, out of memory, hangs, and port problems.
+  - name: Upstream Strata (official project)
+    url: https://github.com/Niko1221/Strata
+    about: For Strata on the GPUs upstream supports. Please don't report problems with this unofficial Windows + Vega fork there.

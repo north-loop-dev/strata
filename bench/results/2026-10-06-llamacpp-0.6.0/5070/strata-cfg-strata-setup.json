@@ -1,0 +1,40 @@
+{
+ "exe": "%USERPROFILE%/Desktop/Strata/GitHub/release/z040/strata.exe",
+ "args": [
+  "--pack",
+  "%USERPROFILE%\\Desktop\\Strata\\Public\\Engine\\packs\\iq3_xxs",
+  "--native",
+  "%USERPROFILE%\\Desktop\\Strata\\IQ3_XXS\\Qwen3.8-Flash-Next-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf",
+  "--ple-gguf",
+  "%USERPROFILE%\\Desktop\\Strata\\IQ3_XXS\\Qwen3.8-Flash-Next-GSQ-RCO-IQ3_XXS-00002-of-00002.gguf",
+  "--expert-profile",
+  "%USERPROFILE%\\Desktop\\Strata\\Public\\Engine\\data\\expert-profile.bin",
+  "--expert-cache",
+  "auto",
+  "--prefill",
+  "auto",
+  "--spec",
+  "4",
+  "--spec-min-p",
+  "0.5",
+  "--mtp",
+  "%USERPROFILE%\\Desktop\\Strata\\Public\\Engine\\mtp\\rt",
+  "--max-context",
+  "36864",
+  "--kv",
+  "int8",
+  "--vision",
+  "--vram-reserve-mib",
+  "2100",
+  "--kv-resident",
+  "32768"
+ ],
+ "cwd": "%USERPROFILE%\\Desktop\\Strata\\Public\\Engine",
+ "tokenizer": "%USERPROFILE%\\Desktop\\Strata\\Public\\Engine\\packs\\iq3_xxs\\tokenizer",
+ "model_name": "qwen3.8-flash-next-iq3_xxs",
+ "log": "%USERPROFILE%\\Desktop\\Strata\\Public\\Engine\\strata-iq3_xxs.log",
+ "lib_dirs": [
+  "%USERPROFILE%\\Desktop\\Strata\\Public\\Engine\\.venv\\Lib\\site-packages\\nvidia\\cu13\\bin\\x86_64"
+ ],
+ "port": 8190
+}
